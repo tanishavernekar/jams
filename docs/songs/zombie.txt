@@ -1,0 +1,34 @@
+Title: Zombie
+Artist: The Cranberries
+Key: Em
+BPM: 83
+
+[Intro]
+Em C G D/F#
+Em C G D
+
+[Verse 1]
+Em C G D x2
+Em C
+G D
+Em C
+G D
+
+[Chorus]
+Em C G D x2
+
+[Interlude]
+Em C G D x2
+
+[Verse 2]
+Em C G D x2
+Em C
+G D
+Em C
+G D
+
+[Chorus]
+Em C G D x2
+
+[Outro]
+Em C G D

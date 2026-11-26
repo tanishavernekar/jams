@@ -1,0 +1,19 @@
+Title: Homeward
+Artist: Sunday Sessions
+Key: G
+BPM: 106
+
+[Verse]
+[G]Follow the road through the [D/F#]pines
+[Em7]Counting the telephone [Cadd9]lines
+[G]There is a place that we [D]know
+[C]Somewhere the slow rivers [G]go
+
+[Chorus]
+C          G       D
+Homeward before the evening
+Em7        C       G
+Homeward before the rain
+
+[Instrumental]
+G D/F# Em7 Cadd9 x2

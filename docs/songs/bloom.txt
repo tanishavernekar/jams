@@ -1,0 +1,29 @@
+Title: Bloom
+Artist: Field Notes
+Key: C
+BPM: 92
+
+[Intro]
+C G Am F x2
+
+[Verse]
+C              G
+Paper boats upon the water
+Am             F
+Little maps of where we've been
+C              G
+Underneath the garden window
+Am             F
+Something new begins again
+
+[Chorus] x2
+F           C         G
+Let it bloom into the morning
+Am          F         C
+Let it grow into the light
+
+[Bridge]
+Dm7              G/B
+Nothing needs to last forever
+F                G
+Just be here with me tonight

@@ -1,0 +1,72 @@
+Title: Torn
+Artist: Natalie Imbruglia
+Key: F
+BPM: 96
+
+[Intro]
+F Fsus4 F Fsus2
+
+[Verse 1]
+F Am
+Bb x2
+F Am
+Am
+Bb x2
+
+[Pre-Chorus 1]
+Dm
+C
+Am
+C
+F
+
+[Chorus 1]
+F C Dm
+Bb F
+C Dm
+Bb F
+C Dm C Bb
+
+[Verse 2]
+F Am
+Bb x2
+
+[Pre-Chorus 2]
+Dm
+C
+Am
+C
+F
+
+[Chorus 2]
+F C Dm
+Bb F
+C Dm
+Bb F
+C Dm C Bb
+
+[Bridge]
+Dm C Bb Dm F C
+
+[Pre-Chorus 3]
+Dm
+C
+Am
+C
+F
+
+[Chorus 3]
+F C Dm
+Bb F
+C Dm
+Bb F
+C Dm
+Bb F
+C Dm C Bb
+
+[Outro]
+Dm C
+Dm
+
+[Solo]
+F C Dm Bb
